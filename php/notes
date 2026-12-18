@@ -1,0 +1,50 @@
+- php is a server lang. that executes its code on server not on browser
+- php(hypertext preprocessor) used to develop dynamic websites/apps{social media}
+- syntax {
+            1.  <?php
+                      // php instructions and comments
+                ?> 
+             2. statements end with semicolon   
+             3. comments by //,# for single line and /* ... */
+             4. to display use echo or print
+          }
+- php variables { - must begin with $
+                  - first character after $ must be letter or underscore
+                  -variable names are case sensitive
+                  - cant contain spaces
+                }
+
+- concatentation operator (.) joins 2 or more strings.
+- var_dump(variable_name) displays value and data type of the variable
+- print_r(array_name) displays elements of array
+- arithematic operators -> $a +,-,*,/,%
+- assignment operators { $x = 2 ($x=2), $x += 6 ($x=$x+6), $x -= 4 ($x=$x-4), $x /= 7 ($x=$x/7), $x %= 3 ($x=$x%3)}
+- comparion operators compare 2 values. it return boolean result(true,false). { == (equal to), === (identical value and type), ! = (not equal), ! == (not identical), <, > , < =, > =}
+- logical operators { && (and), || (or), ! (not) }
+- increment ++ ($x++) , decrement -- ($a--)
+- if (condition)  { ... }
+- if (condition) { ... }
+     else { ... }
+-    switch($var)   {
+                       case 1:
+                           // instruction
+                         break;
+                       case 2:  
+                          // instruction
+                         break;
+                            default: // instruction
+                    }
+
+- receive input by readline()
+
+-     while (condition)   {   }
+
+-     do    {
+                // statements to execute
+            }  while (condition);
+            
+-    for (initialisation; condition; increment) {  ... }            
+            
+            
+            
+

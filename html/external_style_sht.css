@@ -1,0 +1,15 @@
+body {
+  font-family: arial,helvetica,sans-serif; color: blueviolet;
+}
+
+a.nodec {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+li em {
+  font-weight: bold;
+}
